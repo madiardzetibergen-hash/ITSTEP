@@ -485,7 +485,7 @@ Understanding the creation of a web application structure and the use of a frame
           <img src={avatarforcontainer} alt="Avatar" />
           <h2>icdfh</h2>
           <p>Frontend Developer and UX/UI designer</p>
-          <a href="/resume.jpg" download className="downloadButton">Download</a>
+          <a href="/resume.pdf" download className="downloadButton">Download</a>
         </motion.div>
         {/* Правая панель */}
         {renderSection()}
